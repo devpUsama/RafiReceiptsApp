@@ -163,6 +163,8 @@ namespace RafiReceiptsApp
                 var drMinahil = ByType(todaysReceipts, "Dr Minahil");
                 var drAyesha = ByType(todaysReceipts, "Dr Ayesha");
                 var others = ByType(todaysReceipts, "Others");
+                var xray = ByType(todaysReceipts, "X-Ray");
+                var ctScan = ByType(todaysReceipts, "CTScan");
 
                 int totalCountToday = todaysReceipts.Count();
                 decimal totalAmountToday = todaysReceipts.Sum(r => (decimal?)r.Fee) ?? 0m;
@@ -180,6 +182,9 @@ namespace RafiReceiptsApp
                 lblDrMinahilSummary.Text = $"Dr Minahil: {drMinahil.count} tokens, Total: {drMinahil.total:C}";
                 lblDrAyeshaSummary.Text = $"Dr Ayesha: {drAyesha.count} tokens, Total: {drAyesha.total:C}";
                 lblOthersSummary.Text = $"Others: {others.count} tokens, Total: {others.total:C}";
+                lblXRaySummary.Text = $"X-Ray: {xray.count} tokens, Total: {xray.total:C}";
+                lblCTScanSummary.Text = $"CT Scan: {ctScan.count} tokens, Total: {ctScan.total:C}";
+
 
                 lblTodayTotal.Text = $"Today's Total: {totalCountToday} tokens, Amount: {totalAmountToday:C}";
 
@@ -196,6 +201,8 @@ namespace RafiReceiptsApp
                 var m_drMinahil = ByType(monthReceipts, "Dr Minahil");
                 var m_drAyesha = ByType(monthReceipts, "Dr Ayesha");
                 var m_others = ByType(monthReceipts, "Others");
+                var m_xray = ByType(monthReceipts, "X-Ray");
+                var m_ctScan = ByType(monthReceipts, "CTScan");
 
                 int totalCountMonth = monthReceipts.Count();
                 decimal totalAmountMonth = monthReceipts.Sum(r => (decimal?)r.Fee) ?? 0m;
@@ -214,6 +221,8 @@ namespace RafiReceiptsApp
                 lblDrMinahilSummaryMonth.Text = $"Dr Minahil: {m_drMinahil.count} tokens, Total: {m_drMinahil.total:C}";
                 lblDrAyeshaSummaryMonth.Text = $"Dr Ayesha: {m_drAyesha.count} tokens, Total: {m_drAyesha.total:C}";
                 lblOthersSummaryMonth.Text = $"Others: {m_others.count} tokens, Total: {m_others.total:C}";
+                lblXRaySummaryMonth.Text = $"X-Ray: {m_xray.count} tokens, Total: {m_xray.total:C}";
+                lblCTScanSummaryMonth.Text = $"CT Scan: {m_ctScan.count} tokens, Total: {m_ctScan.total:C}";
 
                 lblMonthTotal.Text = $"This Month: {totalCountMonth} tokens, Amount: {totalAmountMonth:C}";
             }
@@ -227,6 +236,8 @@ namespace RafiReceiptsApp
             string summary = $"OPD: {lblOpdSummary.Text}\n" +
                              $"ECG: {lblEcgSummary.Text}\n" +
                              $"USG: {lblUsgSummary.Text}\n" +
+                             $"X-Ray: {lblXRaySummary.Text}\n" +
+                             $"{lblCTScanSummary.Text}\n" +
                              $"Dr Zain: {lblDrZainSummary.Text}\n" +
                              $"Dr Fizza: {lblDrFizzaSummary.Text}\n" +
                              $"Dr Hammad: {lblDrHammadSummary.Text}\n" +
@@ -247,6 +258,8 @@ namespace RafiReceiptsApp
             string summary = $"OPD: {lblOpdSummaryMonth.Text}\n" +
                              $"ECG: {lblEcgSummaryMonth.Text}\n" +
                              $"USG: {lblUsgSummaryMonth.Text}\n" +
+                             $"X-Ray: {lblXRaySummaryMonth.Text}\n" +
+                             $"{lblCTScanSummaryMonth.Text}\n" +
                              $"Dr Zain: {lblDrZainSummaryMonth.Text}\n" +
                              $"Dr Fizza: {lblDrFizzaSummaryMonth.Text}\n" +
                              $"Dr Hammad: {lblDrHammadSummaryMonth.Text}\n" +
@@ -467,6 +480,18 @@ namespace RafiReceiptsApp
         private void btnDailyDrAyesha_Click(object sender, EventArgs e)
         {
             using var form = new DailyTypeRecordsForm("Dr Ayesha");
+            form.ShowDialog();
+        }
+
+        private void btnDailyXRay_Click(object sender, EventArgs e)
+        {
+            using var form = new DailyTypeRecordsForm("X-Ray");
+            form.ShowDialog();
+        }
+
+        private void btnDailyCTScan_Click(object sender, EventArgs e)
+        {
+            using var form = new DailyTypeRecordsForm("CTScan");
             form.ShowDialog();
         }
     }

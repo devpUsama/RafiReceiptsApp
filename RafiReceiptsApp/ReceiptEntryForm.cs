@@ -82,11 +82,16 @@ namespace RafiReceiptsApp
             // If needed, conditionally enable/disable the DoctorName field.
             // Set up the DoctorName field based on the token type.
             // If the token is one that requires user input (like "OPD", "USG", or "ECG"):
-            if (_tokenType == "USG" || _tokenType == "CTScan")
+            if (_tokenType == "USG" || _tokenType == "CTScan" || _tokenType == "X-Ray")
             {
                 cmbUSGType.Visible = true;
                 lblUSGType.Visible = true;
-                lblUSGType.Text = _tokenType == "USG" ? "USG Type" : "CT Type";
+                lblUSGType.Text = _tokenType switch
+                {
+                    "CTScan" => "CT Type",
+                    "X-Ray" => "X-Ray Type",
+                    _ => "USG Type"
+                };
                 cmbUSGType.Items.Clear();
 
                 using (var context = new ApplicationDbContext())
@@ -120,7 +125,7 @@ namespace RafiReceiptsApp
                 txtBP.Visible = false;
                 lblBP.Visible = false;
             }
-            else if (_tokenType == "OPD" || _tokenType == "USG" || _tokenType == "CTScan")
+            else if (_tokenType == "OPD" || _tokenType == "USG" || _tokenType == "CTScan" || _tokenType == "X-Ray")
             {
                 // Hide doctor name field for OPD and USG as well (as specified)
                 txtDoctorName.Visible = false;
@@ -206,16 +211,17 @@ namespace RafiReceiptsApp
                 };
 
                 // Assign the selected type to the database column
-                if (_tokenType == "USG" || _tokenType == "CTScan")
+                if (_tokenType == "USG" || _tokenType == "CTScan" || _tokenType == "X-Ray")
                 {
                     if (cmbUSGType.SelectedItem is not string selectedType)
                     {
-                        MessageBox.Show($"Please select a valid {_tokenType} type.", "Input Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        MessageBox.Show(
+                            $"Please select a valid {_tokenType} type.",
+                            "Input Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                         return;
                     }
                     receipt.USGType = selectedType;
                 }
-
                 // Instantiate the ReceiptService and generate the receipt
                 var service = new ReceiptService();
                 var savedReceipt = service.GenerateAndSaveReceipt(receipt);
@@ -231,11 +237,11 @@ namespace RafiReceiptsApp
                 var printer = new ReceiptPrinter(savedReceipt);
                 try
                 {
-                    printer.Print(); // Print original
+                    printer.Print(); // First copy
 
-                    if (_tokenType == "CTScan")
+                    if (_tokenType == "CTScan" || _tokenType == "X-Ray")
                     {
-                        printer.Print(); // Print duplicate copy for CT Scan
+                        printer.Print(); // Second identical copy
                     }
                 }
                 catch (Exception ex)

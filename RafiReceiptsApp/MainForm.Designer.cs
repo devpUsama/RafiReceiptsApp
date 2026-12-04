@@ -45,6 +45,8 @@
             btnOtherReceipt = new Button();
             btnAdminPrices = new Button();
             panelMainButtons = new Panel();
+            btnXRay = new Button();
+            btnCTScan = new Button();
             panelOtherButton = new Panel();
             btnDrAyesha = new Button();
             btnDrMinahil = new Button();
@@ -54,8 +56,6 @@
             panelAdmin = new Panel();
             btnReturnReceipt = new Button();
             boxSignature = new PictureBox();
-            btnCTScan = new Button();
-            button2 = new Button();
             panelHeader.SuspendLayout();
             panelMainButtons.SuspendLayout();
             panelOtherButton.SuspendLayout();
@@ -69,9 +69,9 @@
             panelHeader.Controls.Add(labelHeader);
             panelHeader.Dock = DockStyle.Top;
             panelHeader.Location = new Point(0, 0);
-            panelHeader.Margin = new Padding(4, 3, 4, 3);
+            panelHeader.Margin = new Padding(3, 2, 3, 2);
             panelHeader.Name = "panelHeader";
-            panelHeader.Size = new Size(1806, 93);
+            panelHeader.Size = new Size(1445, 74);
             panelHeader.TabIndex = 2;
             // 
             // labelHeader
@@ -80,10 +80,9 @@
             labelHeader.AutoSize = true;
             labelHeader.Font = new Font("Microsoft Sans Serif", 19.7999973F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelHeader.ForeColor = SystemColors.ButtonHighlight;
-            labelHeader.Location = new Point(666, 15);
-            labelHeader.Margin = new Padding(4, 0, 4, 0);
+            labelHeader.Location = new Point(533, 12);
             labelHeader.Name = "labelHeader";
-            labelHeader.Size = new Size(430, 46);
+            labelHeader.Size = new Size(354, 38);
             labelHeader.TabIndex = 0;
             labelHeader.Text = "Rafi Medical Complex";
             // 
@@ -92,10 +91,9 @@
             labelHeader2.AutoSize = true;
             labelHeader2.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelHeader2.ForeColor = SystemColors.ActiveCaptionText;
-            labelHeader2.Location = new Point(663, 213);
-            labelHeader2.Margin = new Padding(4, 0, 4, 0);
+            labelHeader2.Location = new Point(530, 170);
             labelHeader2.Name = "labelHeader2";
-            labelHeader2.Size = new Size(348, 29);
+            labelHeader2.Size = new Size(289, 25);
             labelHeader2.TabIndex = 3;
             labelHeader2.Text = "Appointment Receipt System";
             // 
@@ -105,10 +103,10 @@
             btnOPD.FlatStyle = FlatStyle.Flat;
             btnOPD.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnOPD.ForeColor = SystemColors.ButtonHighlight;
-            btnOPD.Location = new Point(63, 70);
-            btnOPD.Margin = new Padding(4, 3, 4, 3);
+            btnOPD.Location = new Point(50, 56);
+            btnOPD.Margin = new Padding(3, 2, 3, 2);
             btnOPD.Name = "btnOPD";
-            btnOPD.Size = new Size(187, 63);
+            btnOPD.Size = new Size(150, 50);
             btnOPD.TabIndex = 1;
             btnOPD.Text = "OPD [F1]";
             btnOPD.UseVisualStyleBackColor = false;
@@ -120,10 +118,9 @@
             labelMainFeature.BackColor = Color.WhiteSmoke;
             labelMainFeature.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelMainFeature.ForeColor = Color.FromArgb(91, 42, 134);
-            labelMainFeature.Location = new Point(63, 12);
-            labelMainFeature.Margin = new Padding(4, 0, 4, 0);
+            labelMainFeature.Location = new Point(50, 10);
             labelMainFeature.Name = "labelMainFeature";
-            labelMainFeature.Size = new Size(162, 25);
+            labelMainFeature.Size = new Size(129, 20);
             labelMainFeature.TabIndex = 0;
             labelMainFeature.Text = "Main Receipts";
             // 
@@ -133,10 +130,10 @@
             btnUSG.FlatStyle = FlatStyle.Flat;
             btnUSG.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnUSG.ForeColor = SystemColors.ButtonHighlight;
-            btnUSG.Location = new Point(63, 141);
-            btnUSG.Margin = new Padding(4, 3, 4, 3);
+            btnUSG.Location = new Point(50, 113);
+            btnUSG.Margin = new Padding(3, 2, 3, 2);
             btnUSG.Name = "btnUSG";
-            btnUSG.Size = new Size(187, 63);
+            btnUSG.Size = new Size(150, 50);
             btnUSG.TabIndex = 2;
             btnUSG.Text = "USG [F2]";
             btnUSG.UseVisualStyleBackColor = false;
@@ -148,10 +145,10 @@
             btnECG.FlatStyle = FlatStyle.Flat;
             btnECG.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnECG.ForeColor = SystemColors.ButtonHighlight;
-            btnECG.Location = new Point(63, 212);
-            btnECG.Margin = new Padding(4, 3, 4, 3);
+            btnECG.Location = new Point(50, 170);
+            btnECG.Margin = new Padding(3, 2, 3, 2);
             btnECG.Name = "btnECG";
-            btnECG.Size = new Size(187, 63);
+            btnECG.Size = new Size(150, 50);
             btnECG.TabIndex = 3;
             btnECG.Text = "ECG [F3]";
             btnECG.UseVisualStyleBackColor = false;
@@ -162,10 +159,9 @@
             labelOtherReceipt.AutoSize = true;
             labelOtherReceipt.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelOtherReceipt.ForeColor = Color.FromArgb(91, 42, 134);
-            labelOtherReceipt.Location = new Point(43, 10);
-            labelOtherReceipt.Margin = new Padding(4, 0, 4, 0);
+            labelOtherReceipt.Location = new Point(34, 8);
             labelOtherReceipt.Name = "labelOtherReceipt";
-            labelOtherReceipt.Size = new Size(169, 25);
+            labelOtherReceipt.Size = new Size(136, 20);
             labelOtherReceipt.TabIndex = 0;
             labelOtherReceipt.Text = "Other Receipts";
             // 
@@ -177,10 +173,10 @@
             btnDrZain.FlatStyle = FlatStyle.Flat;
             btnDrZain.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDrZain.ForeColor = Color.FromArgb(91, 42, 134);
-            btnDrZain.Location = new Point(20, 63);
-            btnDrZain.Margin = new Padding(4, 3, 4, 3);
+            btnDrZain.Location = new Point(16, 50);
+            btnDrZain.Margin = new Padding(3, 2, 3, 2);
             btnDrZain.Name = "btnDrZain";
-            btnDrZain.Size = new Size(227, 63);
+            btnDrZain.Size = new Size(182, 50);
             btnDrZain.TabIndex = 1;
             btnDrZain.Text = "Dr Zain [F4]";
             btnDrZain.UseVisualStyleBackColor = false;
@@ -194,10 +190,10 @@
             btnDrHammad.FlatStyle = FlatStyle.Flat;
             btnDrHammad.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDrHammad.ForeColor = Color.FromArgb(91, 42, 134);
-            btnDrHammad.Location = new Point(20, 298);
-            btnDrHammad.Margin = new Padding(4, 3, 4, 3);
+            btnDrHammad.Location = new Point(16, 238);
+            btnDrHammad.Margin = new Padding(3, 2, 3, 2);
             btnDrHammad.Name = "btnDrHammad";
-            btnDrHammad.Size = new Size(227, 63);
+            btnDrHammad.Size = new Size(182, 50);
             btnDrHammad.TabIndex = 3;
             btnDrHammad.Text = "Dr Hammad [F7]";
             btnDrHammad.UseVisualStyleBackColor = false;
@@ -211,10 +207,10 @@
             btnDrJawad.FlatStyle = FlatStyle.Flat;
             btnDrJawad.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDrJawad.ForeColor = Color.FromArgb(91, 42, 134);
-            btnDrJawad.Location = new Point(20, 218);
-            btnDrJawad.Margin = new Padding(4, 3, 4, 3);
+            btnDrJawad.Location = new Point(16, 174);
+            btnDrJawad.Margin = new Padding(3, 2, 3, 2);
             btnDrJawad.Name = "btnDrJawad";
-            btnDrJawad.Size = new Size(227, 63);
+            btnDrJawad.Size = new Size(182, 50);
             btnDrJawad.TabIndex = 2;
             btnDrJawad.Text = "Dr Jawad [F6]";
             btnDrJawad.UseVisualStyleBackColor = false;
@@ -225,10 +221,9 @@
             labelSystem.AutoSize = true;
             labelSystem.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelSystem.ForeColor = Color.FromArgb(91, 42, 134);
-            labelSystem.Location = new Point(63, 17);
-            labelSystem.Margin = new Padding(4, 0, 4, 0);
+            labelSystem.Location = new Point(50, 14);
             labelSystem.Name = "labelSystem";
-            labelSystem.Size = new Size(223, 25);
+            labelSystem.Size = new Size(179, 20);
             labelSystem.TabIndex = 0;
             labelSystem.Text = "System Preferances";
             // 
@@ -238,10 +233,10 @@
             btnHistory.FlatStyle = FlatStyle.Flat;
             btnHistory.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnHistory.ForeColor = Color.Red;
-            btnHistory.Location = new Point(63, 58);
-            btnHistory.Margin = new Padding(4, 3, 4, 3);
+            btnHistory.Location = new Point(50, 46);
+            btnHistory.Margin = new Padding(3, 2, 3, 2);
             btnHistory.Name = "btnHistory";
-            btnHistory.Size = new Size(187, 63);
+            btnHistory.Size = new Size(150, 50);
             btnHistory.TabIndex = 1;
             btnHistory.Text = "Records [F11]";
             btnHistory.UseVisualStyleBackColor = false;
@@ -255,10 +250,10 @@
             btnOtherReceipt.FlatStyle = FlatStyle.Flat;
             btnOtherReceipt.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnOtherReceipt.ForeColor = Color.FromArgb(91, 42, 134);
-            btnOtherReceipt.Location = new Point(20, 530);
-            btnOtherReceipt.Margin = new Padding(4, 3, 4, 3);
+            btnOtherReceipt.Location = new Point(16, 424);
+            btnOtherReceipt.Margin = new Padding(3, 2, 3, 2);
             btnOtherReceipt.Name = "btnOtherReceipt";
-            btnOtherReceipt.Size = new Size(227, 63);
+            btnOtherReceipt.Size = new Size(182, 50);
             btnOtherReceipt.TabIndex = 4;
             btnOtherReceipt.Text = "Other [F10]";
             btnOtherReceipt.UseVisualStyleBackColor = false;
@@ -270,10 +265,10 @@
             btnAdminPrices.FlatStyle = FlatStyle.Flat;
             btnAdminPrices.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnAdminPrices.ForeColor = Color.Red;
-            btnAdminPrices.Location = new Point(63, 128);
-            btnAdminPrices.Margin = new Padding(4, 3, 4, 3);
+            btnAdminPrices.Location = new Point(50, 102);
+            btnAdminPrices.Margin = new Padding(3, 2, 3, 2);
             btnAdminPrices.Name = "btnAdminPrices";
-            btnAdminPrices.Size = new Size(187, 63);
+            btnAdminPrices.Size = new Size(150, 50);
             btnAdminPrices.TabIndex = 2;
             btnAdminPrices.Text = "Prices [F12]";
             btnAdminPrices.UseVisualStyleBackColor = false;
@@ -283,17 +278,47 @@
             // 
             panelMainButtons.BackColor = Color.WhiteSmoke;
             panelMainButtons.BorderStyle = BorderStyle.FixedSingle;
-            panelMainButtons.Controls.Add(button2);
+            panelMainButtons.Controls.Add(btnXRay);
             panelMainButtons.Controls.Add(btnCTScan);
             panelMainButtons.Controls.Add(btnOPD);
             panelMainButtons.Controls.Add(btnECG);
             panelMainButtons.Controls.Add(btnUSG);
             panelMainButtons.Controls.Add(labelMainFeature);
-            panelMainButtons.Location = new Point(490, 262);
-            panelMainButtons.Margin = new Padding(4, 3, 4, 3);
+            panelMainButtons.Location = new Point(392, 210);
+            panelMainButtons.Margin = new Padding(3, 2, 3, 2);
             panelMainButtons.Name = "panelMainButtons";
-            panelMainButtons.Size = new Size(302, 460);
+            panelMainButtons.Size = new Size(242, 368);
             panelMainButtons.TabIndex = 1;
+            // 
+            // btnXRay
+            // 
+            btnXRay.BackColor = Color.FromArgb(91, 42, 134);
+            btnXRay.FlatStyle = FlatStyle.Flat;
+            btnXRay.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnXRay.ForeColor = SystemColors.ButtonHighlight;
+            btnXRay.Location = new Point(50, 280);
+            btnXRay.Margin = new Padding(3, 2, 3, 2);
+            btnXRay.Name = "btnXRay";
+            btnXRay.Size = new Size(150, 50);
+            btnXRay.TabIndex = 5;
+            btnXRay.Text = "XRay";
+            btnXRay.UseVisualStyleBackColor = false;
+            btnXRay.Click += btnXRay_Click;
+            // 
+            // btnCTScan
+            // 
+            btnCTScan.BackColor = Color.FromArgb(91, 42, 134);
+            btnCTScan.FlatStyle = FlatStyle.Flat;
+            btnCTScan.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnCTScan.ForeColor = SystemColors.ButtonHighlight;
+            btnCTScan.Location = new Point(50, 225);
+            btnCTScan.Margin = new Padding(3, 2, 3, 2);
+            btnCTScan.Name = "btnCTScan";
+            btnCTScan.Size = new Size(150, 50);
+            btnCTScan.TabIndex = 4;
+            btnCTScan.Text = "CT Scan";
+            btnCTScan.UseVisualStyleBackColor = false;
+            btnCTScan.Click += btnCTScan_Click;
             // 
             // panelOtherButton
             // 
@@ -308,10 +333,10 @@
             panelOtherButton.Controls.Add(btnDrJawad);
             panelOtherButton.Controls.Add(btnOtherReceipt);
             panelOtherButton.Controls.Add(btnDrHammad);
-            panelOtherButton.Location = new Point(824, 262);
-            panelOtherButton.Margin = new Padding(4, 3, 4, 3);
+            panelOtherButton.Location = new Point(659, 210);
+            panelOtherButton.Margin = new Padding(3, 2, 3, 2);
             panelOtherButton.Name = "panelOtherButton";
-            panelOtherButton.Size = new Size(519, 605);
+            panelOtherButton.Size = new Size(416, 484);
             panelOtherButton.TabIndex = 2;
             // 
             // btnDrAyesha
@@ -322,10 +347,10 @@
             btnDrAyesha.FlatStyle = FlatStyle.Flat;
             btnDrAyesha.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDrAyesha.ForeColor = Color.FromArgb(91, 42, 134);
-            btnDrAyesha.Location = new Point(267, 140);
-            btnDrAyesha.Margin = new Padding(4, 3, 4, 3);
+            btnDrAyesha.Location = new Point(214, 112);
+            btnDrAyesha.Margin = new Padding(3, 2, 3, 2);
             btnDrAyesha.Name = "btnDrAyesha";
-            btnDrAyesha.Size = new Size(227, 63);
+            btnDrAyesha.Size = new Size(182, 50);
             btnDrAyesha.TabIndex = 9;
             btnDrAyesha.Text = "Dr Ayesha [2]";
             btnDrAyesha.UseVisualStyleBackColor = false;
@@ -339,10 +364,10 @@
             btnDrMinahil.FlatStyle = FlatStyle.Flat;
             btnDrMinahil.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDrMinahil.ForeColor = Color.FromArgb(91, 42, 134);
-            btnDrMinahil.Location = new Point(267, 63);
-            btnDrMinahil.Margin = new Padding(4, 3, 4, 3);
+            btnDrMinahil.Location = new Point(214, 50);
+            btnDrMinahil.Margin = new Padding(3, 2, 3, 2);
             btnDrMinahil.Name = "btnDrMinahil";
-            btnDrMinahil.Size = new Size(227, 63);
+            btnDrMinahil.Size = new Size(182, 50);
             btnDrMinahil.TabIndex = 8;
             btnDrMinahil.Text = "Dr Minahil [1]";
             btnDrMinahil.UseVisualStyleBackColor = false;
@@ -356,10 +381,10 @@
             btnDrZuhaib.FlatStyle = FlatStyle.Flat;
             btnDrZuhaib.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDrZuhaib.ForeColor = Color.FromArgb(91, 42, 134);
-            btnDrZuhaib.Location = new Point(20, 452);
-            btnDrZuhaib.Margin = new Padding(4, 3, 4, 3);
+            btnDrZuhaib.Location = new Point(16, 362);
+            btnDrZuhaib.Margin = new Padding(3, 2, 3, 2);
             btnDrZuhaib.Name = "btnDrZuhaib";
-            btnDrZuhaib.Size = new Size(227, 63);
+            btnDrZuhaib.Size = new Size(182, 50);
             btnDrZuhaib.TabIndex = 7;
             btnDrZuhaib.Text = "Dr Zuhaib [F9]";
             btnDrZuhaib.UseVisualStyleBackColor = false;
@@ -373,10 +398,10 @@
             btnDrTehreem.FlatStyle = FlatStyle.Flat;
             btnDrTehreem.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDrTehreem.ForeColor = Color.FromArgb(91, 42, 134);
-            btnDrTehreem.Location = new Point(20, 375);
-            btnDrTehreem.Margin = new Padding(4, 3, 4, 3);
+            btnDrTehreem.Location = new Point(16, 300);
+            btnDrTehreem.Margin = new Padding(3, 2, 3, 2);
             btnDrTehreem.Name = "btnDrTehreem";
-            btnDrTehreem.Size = new Size(227, 63);
+            btnDrTehreem.Size = new Size(182, 50);
             btnDrTehreem.TabIndex = 6;
             btnDrTehreem.Text = "Dr Tehreem [F8]";
             btnDrTehreem.UseVisualStyleBackColor = false;
@@ -390,10 +415,10 @@
             btnDrFizza.FlatStyle = FlatStyle.Flat;
             btnDrFizza.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDrFizza.ForeColor = Color.FromArgb(91, 42, 134);
-            btnDrFizza.Location = new Point(20, 140);
-            btnDrFizza.Margin = new Padding(4, 3, 4, 3);
+            btnDrFizza.Location = new Point(16, 112);
+            btnDrFizza.Margin = new Padding(3, 2, 3, 2);
             btnDrFizza.Name = "btnDrFizza";
-            btnDrFizza.Size = new Size(227, 63);
+            btnDrFizza.Size = new Size(182, 50);
             btnDrFizza.TabIndex = 5;
             btnDrFizza.Text = "Dr Fizza [F5]";
             btnDrFizza.UseVisualStyleBackColor = false;
@@ -406,10 +431,10 @@
             panelAdmin.Controls.Add(labelSystem);
             panelAdmin.Controls.Add(btnHistory);
             panelAdmin.Controls.Add(btnAdminPrices);
-            panelAdmin.Location = new Point(490, 728);
-            panelAdmin.Margin = new Padding(4, 3, 4, 3);
+            panelAdmin.Location = new Point(392, 582);
+            panelAdmin.Margin = new Padding(3, 2, 3, 2);
             panelAdmin.Name = "panelAdmin";
-            panelAdmin.Size = new Size(302, 280);
+            panelAdmin.Size = new Size(242, 224);
             panelAdmin.TabIndex = 3;
             // 
             // btnReturnReceipt
@@ -418,10 +443,10 @@
             btnReturnReceipt.FlatStyle = FlatStyle.Flat;
             btnReturnReceipt.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnReturnReceipt.ForeColor = Color.Red;
-            btnReturnReceipt.Location = new Point(63, 202);
-            btnReturnReceipt.Margin = new Padding(4, 3, 4, 3);
+            btnReturnReceipt.Location = new Point(50, 162);
+            btnReturnReceipt.Margin = new Padding(3, 2, 3, 2);
             btnReturnReceipt.Name = "btnReturnReceipt";
-            btnReturnReceipt.Size = new Size(187, 63);
+            btnReturnReceipt.Size = new Size(150, 50);
             btnReturnReceipt.TabIndex = 3;
             btnReturnReceipt.Text = "Return Receipt";
             btnReturnReceipt.UseVisualStyleBackColor = false;
@@ -431,49 +456,20 @@
             // boxSignature
             // 
             boxSignature.Image = Properties.Resources.devusama_siganture1;
-            boxSignature.Location = new Point(1561, 1003);
-            boxSignature.Margin = new Padding(4, 3, 4, 3);
+            boxSignature.Location = new Point(1249, 802);
+            boxSignature.Margin = new Padding(3, 2, 3, 2);
             boxSignature.Name = "boxSignature";
-            boxSignature.Size = new Size(227, 113);
+            boxSignature.Size = new Size(182, 90);
             boxSignature.SizeMode = PictureBoxSizeMode.Zoom;
             boxSignature.TabIndex = 4;
             boxSignature.TabStop = false;
             // 
-            // btnCTScan
-            // 
-            btnCTScan.BackColor = Color.FromArgb(91, 42, 134);
-            btnCTScan.FlatStyle = FlatStyle.Flat;
-            btnCTScan.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnCTScan.ForeColor = SystemColors.ButtonHighlight;
-            btnCTScan.Location = new Point(63, 281);
-            btnCTScan.Margin = new Padding(4, 3, 4, 3);
-            btnCTScan.Name = "btnCTScan";
-            btnCTScan.Size = new Size(187, 63);
-            btnCTScan.TabIndex = 4;
-            btnCTScan.Text = "CT Scan";
-            btnCTScan.UseVisualStyleBackColor = false;
-            btnCTScan.Click += btnCTScan_Click;
-            // 
-            // button2
-            // 
-            button2.BackColor = Color.FromArgb(91, 42, 134);
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button2.ForeColor = SystemColors.ButtonHighlight;
-            button2.Location = new Point(63, 350);
-            button2.Margin = new Padding(4, 3, 4, 3);
-            button2.Name = "button2";
-            button2.Size = new Size(187, 63);
-            button2.TabIndex = 5;
-            button2.Text = "XRay";
-            button2.UseVisualStyleBackColor = false;
-            // 
             // MainForm
             // 
-            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.WhiteSmoke;
-            ClientSize = new Size(1806, 1050);
+            ClientSize = new Size(1445, 840);
             Controls.Add(boxSignature);
             Controls.Add(panelAdmin);
             Controls.Add(panelOtherButton);
@@ -482,8 +478,8 @@
             Controls.Add(panelHeader);
             Icon = (Icon)resources.GetObject("$this.Icon");
             KeyPreview = true;
-            Margin = new Padding(4, 3, 4, 3);
-            MinimumSize = new Size(1819, 1018);
+            Margin = new Padding(3, 2, 3, 2);
+            MinimumSize = new Size(1459, 824);
             Name = "MainForm";
             Text = "Rafi Medical Complex";
             Load += MainForm_Load;
@@ -526,7 +522,7 @@
         private Button btnDrTehreem;
         private Button btnDrMinahil;
         private Button btnDrAyesha;
-        private Button button2;
+        private Button btnXRay;
         private Button btnCTScan;
     }
 }

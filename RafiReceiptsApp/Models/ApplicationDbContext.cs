@@ -70,7 +70,9 @@ namespace RafiReceiptsApp.Models
                 new PriceSetting { Id = 13, Category = "Dr", SubType = "Dr Tehreem", Price = 500.00m },
                 new PriceSetting { Id = 14, Category = "Dr", SubType = "Dr Zuhaib", Price = 500.00m },
                 new PriceSetting { Id = 15, Category = "Dr", SubType = "Dr Minahil", Price = 1000.00m },
-                new PriceSetting { Id = 16, Category = "Dr", SubType = "Dr Ayesha", Price = 500.00m }
+                new PriceSetting { Id = 16, Category = "Dr", SubType = "Dr Ayesha", Price = 500.00m },
+                new PriceSetting { Id = 26, Category = "X-Ray", SubType = "Single View", Price = 500.00m },
+                new PriceSetting { Id = 27, Category = "X-Ray", SubType = "Double View", Price = 700.00m }
             );
 
             base.OnModelCreating(modelBuilder);

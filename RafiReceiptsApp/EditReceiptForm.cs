@@ -63,25 +63,35 @@ namespace RafiReceiptsApp
             txtFee.Text = _receipt.Fee.ToString("F2");
             txtDoctorName.Text = _receipt.DoctorName;
 
-            // If the receipt type is USG, load and display the USG combobox.
-            if (_receipt.TokenType == "USG")
+            if (_receipt.TokenType == "USG" || _receipt.TokenType == "CTScan" || _receipt.TokenType == "X-Ray")
             {
                 cmbUSGType.Visible = true;
                 lblUSGType.Visible = true;
+                lblUSGType.Text = _receipt.TokenType switch
+                {
+                    "CTScan" => "CT Type",
+                    "X-Ray" => "X-Ray Type",
+                    _ => "USG Type"
+                };
+
                 using (var context = new ApplicationDbContext())
                 {
-                    var usgTypes = context.PriceSettings
-                                          .Where(p => p.Category == "USG")
-                                          .OrderBy(p => p.Id)
-                                          .Select(p => p.SubType)
-                                          .ToList();
+                    var scanTypes = context.PriceSettings
+                                           .Where(p => p.Category == _receipt.TokenType)
+                                           .OrderBy(p => p.Id)
+                                           .Select(p => p.SubType)
+                                           .ToList();
                     cmbUSGType.Items.Clear();
-                    foreach (var type in usgTypes)
+                    foreach (var type in scanTypes)
                         cmbUSGType.Items.Add(type);
                 }
-                // Optionally select based on stored data if you added a property for USG type.
-                // cmbUSGType.SelectedItem = _receipt.USGType;
+
+                if (!string.IsNullOrWhiteSpace(_receipt.USGType))
+                {
+                    cmbUSGType.SelectedItem = _receipt.USGType;
+                }
             }
+        
         }
 
         private bool ConfirmUpdate()
@@ -150,6 +160,10 @@ namespace RafiReceiptsApp
             _receipt.Fee = decimal.Parse(txtFee.Text);
 
             // If USG, you might update _receipt.USGType accordingly.
+            if (cmbUSGType.Visible && cmbUSGType.SelectedItem is string selectedSubType)
+            {
+                _receipt.USGType = selectedSubType;
+            }
 
             try
             {

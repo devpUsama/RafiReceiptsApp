@@ -262,5 +262,12 @@ namespace RafiReceiptsApp
             ReceiptEntryForm form = new ReceiptEntryForm("CTScan");
             form.ShowDialog();
         }
+
+        private void btnXRay_Click(object sender, EventArgs e)
+        {
+            var receiptForm = new ReceiptEntryForm("X-Ray");
+            receiptForm.ShowDialog();
+        }
     }
+    
 }
